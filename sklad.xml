@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sklad>
+    <produkt id="1">
+        <nazev>Notebook Lenovo</nazev>
+        <cena>25990.00</cena>
+        <pocet>3</pocet>
+    </produkt>
+    <produkt id="2">
+        <nazev>Mys Logitech</nazev>
+        <cena>599.00</cena>
+        <pocet>15</pocet>
+    </produkt>
+    <produkt id="3">
+        <nazev>Monitor Samsung</nazev>
+        <cena>8990.00</cena>
+        <pocet>1</pocet>
+    </produkt>
+    <produkt id="4">
+        <nazev>Klavesnice Mechanical</nazev>
+        <cena>1890.00</cena>
+        <pocet>0</pocet>
+    </produkt>
+    <produkt id="5">
+        <nazev>USB Hub</nazev>
+        <cena>349.00</cena>
+        <pocet>22</pocet>
+    </produkt>
+</sklad>
